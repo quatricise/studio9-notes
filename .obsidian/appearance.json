@@ -1,0 +1,9 @@
+{
+  "cssTheme": "Obsidian Nord",
+  "theme": "obsidian",
+  "accentColor": "#c8cada",
+  "enabledCssSnippets": [
+    "comment-style"
+  ],
+  "baseFontSizeAction": true
+}

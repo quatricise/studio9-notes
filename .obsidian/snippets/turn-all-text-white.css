@@ -1,0 +1,19 @@
+* {
+  color: white !important
+}
+.cm-line span.cm-strong {
+  color: white !important
+}
+span.cm-strong {
+  color: white !important
+}
+span.cm-header.cm-header-6.cm-hmd-internal-link {
+  color: white !important
+}
+
+span.cm-comment {
+  color: hsl(0, 0%, 100%) !important;
+}
+span.cm-comment .cm-formatting {
+  color: hsl(0, 0%, 100%) !important;
+}

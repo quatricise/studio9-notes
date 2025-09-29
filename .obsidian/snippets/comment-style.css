@@ -1,0 +1,8 @@
+span.cm-comment {
+  color: hsl(222, 13%, 75%) !important;
+  /* font-style: italic; */
+  /* font-family: monospace; */
+}
+span.cm-comment .cm-formatting {
+  color: hsl(224, 12%, 37%) !important;
+}

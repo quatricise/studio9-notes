@@ -1,0 +1,126 @@
+{
+  "settings": {
+    "useAdvancedFormatting": true,
+    "countType": "none",
+    "countConfig": {
+      "$sessionCountType": "word"
+    },
+    "countType2": "pagedecimal",
+    "countConfig2": {
+      "$sessionCountType": "word",
+      "customSuffix": " pages"
+    },
+    "countType3": "none",
+    "countConfig3": {
+      "$sessionCountType": "word"
+    },
+    "pipeSeparator": "|",
+    "abbreviateDescriptions": false,
+    "alignment": "right",
+    "showSameCountsOnFolders": true,
+    "folderCountType": "word",
+    "folderCountConfig": {
+      "customSuffix": "w",
+      "$sessionCountType": "word"
+    },
+    "folderCountType2": "none",
+    "folderCountConfig2": {
+      "$sessionCountType": "word"
+    },
+    "folderCountType3": "none",
+    "folderCountConfig3": {
+      "$sessionCountType": "word"
+    },
+    "folderPipeSeparator": "|",
+    "folderAbbreviateDescriptions": false,
+    "folderAlignment": "inline",
+    "showSameCountsOnRoot": true,
+    "rootCountType": "word",
+    "rootCountConfig": {
+      "customSuffix": "w",
+      "$sessionCountType": "word"
+    },
+    "rootCountType2": "none",
+    "rootCountConfig2": {
+      "$sessionCountType": "word"
+    },
+    "rootCountType3": "none",
+    "rootCountConfig3": {
+      "$sessionCountType": "word"
+    },
+    "rootPipeSeparator": "|",
+    "rootAbbreviateDescriptions": false,
+    "showAdvanced": false,
+    "labelOpacity": 0.75,
+    "wordsPerMinute": 265,
+    "charsPerMinute": 500,
+    "wordsPerPage": 300,
+    "charsPerPage": 1500,
+    "charsPerPageIncludesWhitespace": false,
+    "characterCountType": "AllCharacters",
+    "pageCountType": "ByWords",
+    "includeDirectories": "",
+    "excludeComments": false,
+    "excludeCodeBlocks": false,
+    "excludeNonVisibleLinkPortions": false,
+    "excludeFootnotes": false,
+    "momentDateFormat": "",
+    "debugMode": false
+  },
+  "cachedCounts": {
+    "Setting up webManager on a new computer.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 333,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.11,
+      "characterCount": 2075,
+      "nonWhitespaceCharacterCount": 1700,
+      "newlineCount": 45,
+      "readingTimeInMinutes": 1.2566037735849056,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1759135661574,
+      "modifiedDate": 1759147924254,
+      "sizeInBytes": 2080,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.11,
+        "wordCount": 333,
+        "characterCount": 2075,
+        "nonWhitespaceCharacterCount": 1700,
+        "newlineCount": 45
+      }
+    },
+    "Programmer's Guide to Old Studio9 Projects.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 732,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 2.44,
+      "characterCount": 4377,
+      "nonWhitespaceCharacterCount": 3607,
+      "newlineCount": 51,
+      "readingTimeInMinutes": 2.762264150943396,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1757330588333,
+      "modifiedDate": 1759135875276,
+      "sizeInBytes": 4385,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 2.44,
+        "wordCount": 732,
+        "characterCount": 4377,
+        "nonWhitespaceCharacterCount": 3607,
+        "newlineCount": 51
+      }
+    }
+  }
+}
